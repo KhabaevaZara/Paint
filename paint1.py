@@ -8,7 +8,7 @@ COLS, ROWS = 100, 78
 CELL_W = WIDTH / COLS
 CELL_H = HEIGHT / ROWS
 FRAMES = 20
-FILENAME = "van_gogh_starry_night.gif"
+FILENAME = "van_gog.gif"
 
 
 
